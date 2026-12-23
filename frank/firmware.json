@@ -1,0 +1,67 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "athena",
+  "name": "athena",
+  "category": "os",
+  "authors": [
+    "Mikhail Matveev"
+  ],
+  "psram": "required",
+  "audio": [],
+  "text": {
+    "en": {
+      "excerpt": "A small language model that chats in English or Russian.",
+      "summary": "A small language model that chats in English or Russian. It runs on the board, without a network. The model is on the SD card.",
+      "highlights": [
+        "A language model running on the RP2350 itself.",
+        "English and Russian models.",
+        "A green-phosphor terminal over HDMI, USB keyboard."
+      ]
+    },
+    "ru": {
+      "excerpt": "Небольшая языковая модель, с которой можно поболтать по-русски или по-английски.",
+      "summary": "Небольшая языковая модель, с которой можно поболтать по-русски или по-английски. Работает на самой плате, без сети. Модель лежит на SD-карте.",
+      "highlights": [
+        "Языковая модель работает на самом RP2350.",
+        "Модели на английском и русском.",
+        "Зелёный терминал по HDMI, USB-клавиатура."
+      ]
+    },
+    "uk": {
+      "excerpt": "Невелика мовна модель, з якою можна побалакати англійською або російською.",
+      "summary": "Невелика мовна модель, з якою можна побалакати англійською або російською. Працює на самій платі, без мережі. Модель лежить на SD-картці.",
+      "highlights": [
+        "Мовна модель працює на самому RP2350.",
+        "Моделі англійською та російською.",
+        "Зелений термінал через HDMI, USB-клавіатура."
+      ]
+    },
+    "be": {
+      "excerpt": "Невялікая моўная мадэль, з якой можна пагутарыць па-англійску або па-руску.",
+      "summary": "Невялікая моўная мадэль, з якой можна пагутарыць па-англійску або па-руску. Працуе на самой плаце, без сеткі. Мадэль ляжыць на SD-картцы.",
+      "highlights": [
+        "Моўная мадэль працуе на самім RP2350.",
+        "Мадэлі па-англійску і па-руску.",
+        "Зялёны тэрмінал праз HDMI, USB-клавіятура."
+      ]
+    },
+    "de": {
+      "excerpt": "Ein kleines Sprachmodell zum Plaudern auf Englisch oder Russisch.",
+      "summary": "Ein kleines Sprachmodell zum Plaudern auf Englisch oder Russisch. Läuft auf der Platine selbst, ohne Netz. Das Modell liegt auf der SD-Karte.",
+      "highlights": [
+        "Ein Sprachmodell, das auf dem RP2350 selbst läuft.",
+        "Modelle auf Englisch und Russisch.",
+        "Grünes Terminal über HDMI, USB-Tastatur."
+      ]
+    }
+  },
+  "screenshots": [],
+  "entries": [
+    {
+      "id": "athena",
+      "title": "Athena",
+      "description": "A small language model on FRANK, in English and Russian."
+    }
+  ]
+}
