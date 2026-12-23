@@ -14,45 +14,45 @@
       "excerpt": "A small language model that chats in English or Russian.",
       "summary": "A small language model that chats in English or Russian. It runs on the board, without a network. The model is on the SD card.",
       "highlights": [
-        "A language model running on the RP2350 itself.",
-        "English and Russian models.",
-        "A green-phosphor terminal over HDMI, USB keyboard."
+        "English and Russian models, downloaded separately.",
+        "The first start takes about three minutes, later ones do not.",
+        "Looks like an old green terminal; needs a USB keyboard."
       ]
     },
     "ru": {
       "excerpt": "Небольшая языковая модель, с которой можно поболтать по-русски или по-английски.",
       "summary": "Небольшая языковая модель, с которой можно поболтать по-русски или по-английски. Работает на самой плате, без сети. Модель лежит на SD-карте.",
       "highlights": [
-        "Языковая модель работает на самом RP2350.",
-        "Модели на английском и русском.",
-        "Зелёный терминал по HDMI, USB-клавиатура."
+        "Модели для русского и английского, скачиваются отдельно.",
+        "Первый запуск — около трёх минут, дальше быстро.",
+        "Выглядит как старый зелёный терминал; нужна клавиатура USB."
       ]
     },
     "uk": {
       "excerpt": "Невелика мовна модель, з якою можна побалакати англійською або російською.",
       "summary": "Невелика мовна модель, з якою можна побалакати англійською або російською. Працює на самій платі, без мережі. Модель лежить на SD-картці.",
       "highlights": [
-        "Мовна модель працює на самому RP2350.",
-        "Моделі англійською та російською.",
-        "Зелений термінал через HDMI, USB-клавіатура."
+        "Моделі для англійської та російської, завантажуються окремо.",
+        "Перший запуск — близько трьох хвилин, далі швидко.",
+        "Виглядає як старий зелений термінал; потрібна клавіатура USB."
       ]
     },
     "be": {
       "excerpt": "Невялікая моўная мадэль, з якой можна пагутарыць па-англійску або па-руску.",
       "summary": "Невялікая моўная мадэль, з якой можна пагутарыць па-англійску або па-руску. Працуе на самой плаце, без сеткі. Мадэль ляжыць на SD-картцы.",
       "highlights": [
-        "Моўная мадэль працуе на самім RP2350.",
-        "Мадэлі па-англійску і па-руску.",
-        "Зялёны тэрмінал праз HDMI, USB-клавіятура."
+        "Мадэлі для англійскай і рускай, спампоўваюцца асобна.",
+        "Першы запуск — каля трох хвілін, далей хутка.",
+        "Выглядае як стары зялёны тэрмінал; патрэбная клавіятура USB."
       ]
     },
     "de": {
       "excerpt": "Ein kleines Sprachmodell zum Plaudern auf Englisch oder Russisch.",
       "summary": "Ein kleines Sprachmodell zum Plaudern auf Englisch oder Russisch. Läuft auf der Platine selbst, ohne Netz. Das Modell liegt auf der SD-Karte.",
       "highlights": [
-        "Ein Sprachmodell, das auf dem RP2350 selbst läuft.",
-        "Modelle auf Englisch und Russisch.",
-        "Grünes Terminal über HDMI, USB-Tastatur."
+        "Modelle für Englisch und Russisch, getrennt herunterzuladen.",
+        "Der erste Start dauert rund drei Minuten, danach geht es schnell.",
+        "Sieht aus wie ein altes grünes Terminal; braucht eine USB-Tastatur."
       ]
     }
   },
