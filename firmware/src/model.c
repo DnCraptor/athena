@@ -94,6 +94,9 @@ uint32_t model_flash_size(void) {
     const uint8_t *start = (const uint8_t *)XIP_NOCACHE_NOALLOC_BASE;
     for (uint32_t size = 2u << 20; size < 16u << 20; size <<= 1)
         if (!memcmp(start, start + size, 4096)) return size;
+    /* installed by frank-kickstart, the last 260 KB are the launcher's: its
+     * mark ends the 4 KB before it */
+    if (*(const uint32_t *)(start + 0xFBFFFC) == 0x3836D91Au) return 0xFBF000u;
     return 16u << 20;
 }
 
